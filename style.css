@@ -1,0 +1,664 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body, html {
+    height: 100%;
+    line-height: 1.8;
+    font-family: "Raleway, sans-serif";
+}
+
+body, h1, h2, h3, h4, h5, h6 {
+    font-family: "Raleway, sans-serif";
+
+}
+
+body.light-theme {
+  background-color: rgb(255, 255, 255);
+  color: black;
+}
+
+body.dark-theme {
+  background-color: #393636;
+  color: white;
+}
+
+
+.bgimg-1 {
+    background-position: center;
+    background-size: cover;
+    background-image: url("food1.jpeg");
+    min-height: 100%;
+}
+
+.header-title {
+    padding: 48px;
+}
+
+.header-main-text {
+    font-size: 64px;
+    line-height: 1.2;
+}
+
+.header-mobile-text {
+    font-size: 32px;
+}
+
+.promo-box {
+    border: 2px solid green;
+    background-color: white;
+    color: black;
+    padding: 8px 16px;
+    display: inline-block;
+}
+
+.nav-button {
+    padding: 16px;
+}
+
+.sidebar-close-btn {
+    padding: 16px;
+}
+
+.about-section {
+    padding: 128px 16px;
+    background-color: white;
+    color: inherit;
+}
+
+.about-title {
+    text-align: center;
+}
+
+.about-subtitle {
+    text-align: center;
+    font-size: 18px;
+}
+
+.about-icon-container {
+    margin-top: 64px;
+}
+
+.about-icon {
+    margin-bottom: 16px;
+    font-size: 64px;
+}
+
+.about-icon-title {
+    font-size: 18px;
+}
+
+.promo-section {
+    padding: 128px 16px;
+    background-color: green;
+}
+
+.promo-title {
+    color: white;
+    font-weight: bold;
+}
+
+.promo-text {
+    color: white;
+}
+
+.promo-button {
+    background-color: black;
+    color: white;
+    padding: 12px 24px;
+    text-decoration: none;
+    display: inline-block;
+}
+
+.promo-button:hover {
+    background-color: #333;
+}
+
+.promo-image {
+    position: absolute;
+    right: 5%;
+    max-width: 500px;
+}
+
+.meal-section {
+    padding: 128px 16px;
+}
+
+.meal-section {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.meal-title {
+    text-align: center;
+}
+
+.meal-subtitle {
+    text-align: center;
+    font-size: 18px;
+}
+
+.meal-card {
+    margin-bottom: 16px;
+}
+
+.meal-card {
+    display: flex;
+}
+
+.meal-section .w3-row-padding {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.meal-image {
+    width: 100%;
+}
+
+.meal-name {
+    font-size: 24px;
+}
+
+.meal-description {
+    opacity: 0.6;
+}
+
+.meal-calories {
+    font-weight: bold;
+}
+
+.order-button {
+    width: 100%;
+    background-color: #f1f1f1;
+    border: none;
+    padding: 12px;
+    cursor: pointer;
+    margin-top: auto;
+}
+
+.order-button:hover {
+    background-color: #f4f1f1;
+}
+
+.stats-section {
+    background-color: #001f5c;
+    color: white;
+}
+
+.stats-section .w3-quarter {
+    background-color: transparent;
+}
+
+.stat-number {
+    font-size: 32px;
+}
+
+.feedback-section {
+    padding: 128px 16px;
+}
+
+.feedback-title {
+    text-align: center;
+}
+
+.feedback-subtitle {
+    text-align: center;
+    font-size: 18px;
+}
+
+.feedback-image {
+    width: 100%;
+    cursor: pointer;
+}
+
+.feedback-image:hover {
+    opacity: 0.7;
+}
+
+.modal-content {
+    background-color: black;
+}
+
+.modal-close {
+    font-size: 40px;
+    padding: 16px;
+}
+
+.modal-img-container {
+    padding: 64px;
+    text-align: center;
+}
+
+.pricing-section {
+    background-color: green;
+    color: white;
+    padding: 128px 16px;
+    text-align: center;
+}
+
+.pricing-title {
+    font-size: 24px;
+}
+
+.pricing-subtitle {
+    font-size: 18px;
+}
+
+.pricing-card {
+    list-style-type: none;
+    background-color: white;
+    color: black;
+    padding: 0;
+    margin: 0;
+}
+
+.pricing-card:hover {
+    box-shadow: 0 4px 20px rgba(0,0,0,0.2);
+}
+
+.pricing-header {
+    background-color: black;
+    color: white;
+    font-size: 24px;
+    padding: 32px;
+}
+
+.pricing-header-blue {
+    background-color: #2196F3;
+    color: white;
+    font-size: 24px;
+    padding: 48px;
+}
+
+.pricing-feature {
+    padding: 16px;
+    border-bottom: 1px solid #ddd;
+}
+
+.pricing-price {
+    font-size: 32px;
+    font-weight: bold;
+}
+
+.pricing-period {
+    opacity: 0.6;
+}
+
+.pricing-footer {
+    background-color: #f1f1f1;
+    padding: 24px;
+}
+
+.pricing-button {
+    background-color: black;
+    color: white;
+    padding: 12px 24px;
+    border: none;
+    cursor: pointer;
+}
+
+.pricing-button:hover {
+    background-color: #333;
+}
+
+.contact-section {
+    background-color: #f1f1f1;
+    padding: 128px 16px;
+}
+
+.contact-title {
+    text-align: center;
+}
+
+.contact-subtitle {
+    text-align: center;
+    font-size: 18px;
+}
+
+.contact-info {
+    margin-top: 48px;
+}
+
+.contact-icon {
+    font-size: 32px;
+    margin-right: 16px;
+}
+
+.contact-detail {
+    margin: 16px 0;
+}
+
+.contact-form {
+    margin-top: 24px;
+}
+
+.form-input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    margin: 8px 0;
+}
+
+.submit-button {
+    background-color: green;
+    color: white;
+    padding: 12px 24px;
+    border: none;
+    cursor: pointer;
+}
+
+.submit-button:hover {
+    background-color: darkgreen;
+}
+
+.footer {
+    background-color: green;
+    color: white;
+    text-align: center;
+    padding: 64px;
+}
+
+.back-to-top {
+    background-color: #f1f1f1;
+    color: black;
+    padding: 12px 24px;
+    text-decoration: none;
+    display: inline-block;
+}
+
+.back-to-top:hover {
+    background-color: #ddd;
+}
+
+.social-icons {
+    font-size: 24px;
+    margin: 24px 0;
+}
+
+.social-icon {
+    margin: 0 4px;
+    cursor: pointer;
+}
+
+.social-icon:hover {
+    opacity: 0.7;
+}
+
+.footer-link {
+    color: white;
+}
+
+.footer-link:hover {
+    color: green;
+}
+
+.relative {
+    position: relative;
+}
+
+.absolute-right {
+    position: absolute;
+    right: 5%;
+}
+
+div.w3-container div.w3-row-padding div.w3-col p.w3-large {
+    font-weight: 500;
+}
+
+.nav-button:first-child {
+    font-weight: bold;
+}
+
+.meal-card:last-child {
+    margin-right: 0;
+}
+
+.order-button:hover {
+    background-color: #4CAF50;
+    color: rgb(255, 255, 255);
+    transition: 0.3s;
+}
+
+.contact-detail::before {
+    content: "✓ ";
+    color: green;
+    font-weight: bold;
+}
+
+.promo-title::after {
+    content: " 🌱";
+    font-size: 24px;
+}
+
+.meal-card:nth-child(odd) {
+    background-color: #ffffff;
+}
+
+
+@media only screen and (max-width: 600px) {
+    .header-main-text {
+        font-size: 32px;
+    }
+    
+    .promo-box {
+        font-size: 16px;
+        padding: 6px 12px;
+    }
+    
+    .w3-col {
+        width: 100%;
+        margin-bottom: 20px;
+    }
+    
+    .about-section, .promo-section, .meal-section, 
+    .feedback-section, .pricing-section, .contact-section {
+        padding: 64px 16px;
+    }
+    
+    .promo-image {
+        position: relative;
+        right: 0;
+        width: 100%;
+        margin-top: 30px;
+    }
+    
+    .stat-number {
+        font-size: 24px;
+    }
+    
+    .w3-quarter, .w3-third {
+        width: 100%;
+    }
+    
+    .social-icons {
+        font-size: 20px;
+    }
+    
+    .w3-third {
+        margin-bottom: 20px;
+    }
+  
+    .nav-button, .order-button, .pricing-button, .submit-button {
+        padding: 14px;
+        font-size: 16px;
+    }
+    
+    .form-input {
+        padding: 15px;
+        font-size: 16px;
+    }
+}
+
+
+@media only screen and (max-width: 600px) {
+    .w3-hide-small {
+        display: none ;
+    }
+    
+    .w3-hide-large {
+        display: block ;
+    }
+}
+
+.green-theme {
+    color: darkgreen;
+}
+
+.green-theme p {
+    color: inherit; 
+}
+
+.float-example {
+    float: left;
+    width: 50%;
+    padding: 10px;
+}
+
+.clearfix::after {
+    content: "";
+    clear: both;
+    display: table;
+}
+
+.flex-center {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.static-example {
+    position: static;
+}
+
+.relative-example {
+    position: relative;
+    top: 10px;
+}
+
+.fixed-example {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+}
+
+.absolute-example {
+    position: absolute;
+    top: 0;
+    right: 0;
+}
+
+.sticky-example {
+    position: sticky;
+    top: 0;
+}
+
+.quiz-title {
+    background-color: #4CAF50;
+    color: white;
+    padding: 15px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.quiz-section {
+    padding: 100px 20px;
+    background-color: #fffefa;
+}
+
+.quiz-section p {
+    font-size: 20px;  
+    font-weight: 600;  
+}
+
+.quiz-section select {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0 20px;
+}
+
+#quizResult {
+    margin-top: 20px;
+    font-weight: bold;
+    text-align: center;
+}
+
+.quiz-result-box {
+    background-color: #d9f2d9; 
+    padding: 20px;
+    border-radius: 10px;
+    margin-top: 30px;
+    text-align: center;
+}
+
+#quiz-result {
+    font-size: 22px;  
+    color: darkgreen;
+}
+
+.result-box {
+    margin-top: 30px;
+    padding: 20px;
+    background-color: #4CAF50;
+    color: white;
+    border-radius: 15px;
+    text-align: center;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+
+body.dark-theme .about-section,
+body.dark-theme .quiz-section,
+body.dark-theme .meal-section,
+body.dark-theme .w3-container,
+body.dark-theme .pricing-card,
+body.dark-theme .contact-section {
+    background-color: #2c2c2c ;
+    color: white ;
+}
+
+body.dark-theme .w3-card {
+    background-color: #333 ;
+    color: white ;
+}
+
+body.dark-theme .meal-description,
+body.dark-theme .meal-calories,
+body.dark-theme p,
+body.dark-theme h1,
+body.dark-theme h2,
+body.dark-theme h3,
+body.dark-theme h4,
+body.dark-theme h5,
+body.dark-theme h6 {
+    color: white ;
+}
+
+body.dark-theme select {
+    background-color: #444;
+    color: white;
+    border: 1px solid #777;
+}
+
+body.dark-theme .result-box {
+    background-color: #4CAF50;
+    color: white;
+}
+
+body.dark-theme div.contact-section {
+    background-color: #2c2c2c;
+    color: white;
+}
+
+body.dark-theme div.contact-section .form-input {
+    background-color: #444;
+    color: white;
+    border-color: #666;
+}
+
+body.dark-theme div.contact-section .submit-button {
+    background-color: #4CAF50;
+    color: white;
+}

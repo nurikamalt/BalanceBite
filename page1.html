@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>BalanceBite</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="https://www.w3schools.com/w3css/5/w3.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Raleway">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="w3-top">
+    <div class="w3-bar w3-white w3-card" id="myNavbar">
+        <a href="#home" class="w3-bar-item w3-button w3-wide">BalanceBite</a>
+        <button id="theme-toggle-main" class="w3-button w3-black w3-right"> Change theme </button>
+        <div class="w3-right w3-hide-small">
+            <a href="#about" class="w3-bar-item w3-button nav-button">ABOUT</a>
+            <a href="#menu" class="w3-bar-item w3-button nav-button"><i class="fa fa-heart"></i> MENU</a>
+            <a href="#feedback" class="w3-bar-item w3-button nav-button"><i class="fa fa-th"></i> FEEDBACK</a>
+            <a href="#subscriptions" class="w3-bar-item w3-button nav-button"><i class="fa fa-usd"></i> SUBSCRIPTIONS</a>
+            <a href="#ordernow" class="w3-bar-item w3-button nav-button"><i class="fa fa-envelope"></i> ORDER NOW</a>
+        </div>
+        <a href="javascript:void(0)" class="w3-bar-item w3-button w3-right w3-hide-large w3-hide-medium" onclick="w3_open()">
+            <i class="fa fa-bars"></i>
+        </a>
+    </div>
+</div>
+
+<nav class="w3-sidebar w3-bar-block w3-black w3-card w3-animate-left w3-hide-medium w3-hide-large" style="display:none" id="mySidebar">
+    <a href="javascript:void(0)" class="w3-bar-item w3-button" id="theme-toggle-sidebar">Toggle Theme</a>
+    <a href="javascript:void(0)" onclick="w3_close()" class="w3-bar-item w3-button w3-large w3-padding-16 sidebar-close-btn">Close ×</a>
+    <a href="#about" onclick="w3_close()" class="w3-bar-item w3-button">ABOUT</a>
+    <a href="#menu" onclick="w3_close()" class="w3-bar-item w3-button">MENU</a>
+    <a href="#feedback" onclick="w3_close()" class="w3-bar-item w3-button">FEEDBACK</a>
+    <a href="#subscriptions" onclick="w3_close()" class="w3-bar-item w3-button">SUBSCRIPTIONS</a>
+    <a href="#ordernow" onclick="w3_close()" class="w3-bar-item w3-button">ORDER NOW</a>
+</nav>
+
+<header class="bgimg-1 w3-display-container w3-grayscale-min" id="home">
+    <div class="w3-display-left w3-text-white header-title">
+        <span class="w3-jumbo w3-hide-small header-main-text"> Power your life with <strong> BalanceBite</strong> </span><br>
+        <span class="w3-xxlarge w3-hide-large w3-hide-medium header-mobile-text">Power your life with every bite</span><br>
+        <span class="w3-large promo-box"> <strong> Weekly wellness at your door. </strong></span>
+        <p><a href="#about" class="w3-button w3-white w3-padding-large w3-large w3-margin-top w3-opacity w3-hover-opacity-off">Learn more and start your healthy era today!</a></p>
+    </div>
+    <div class="w3-display-bottomleft w3-text-grey w3-large" style="padding:24px 48px">
+        <i class="fa fa-facebook-official w3-hover-opacity"></i>
+        <i class="fa fa-instagram w3-hover-opacity"></i>
+        <i class="fa fa-snapchat w3-hover-opacity"></i>
+        <i class="fa fa-pinterest-p w3-hover-opacity"></i>
+        <i class="fa fa-twitter w3-hover-opacity"></i>
+        <i class="fa fa-linkedin w3-hover-opacity"></i>
+    </div>
+</header>
+
+<div class="w3-container about-section" id="about">
+    <h3 class="w3-center about-title">ABOUT US</h3>
+    <p class="w3-center w3-large about-subtitle">Our Values and Mission</p>
+    <div class="w3-row-padding w3-center about-icon-container">
+        <div class="w3-quarter">
+            <i class="fa fa-heart w3-margin-bottom w3-jumbo w3-center about-icon"></i>
+            <p class="w3-large about-icon-title">Health is Wealth</p>
+            <p>We believe healthy eating should be simple, accessible, and enjoyable.
+                 Every meal is carefully designed to provide balanced nutrition that supports energy,
+                  wellbeing, and long-term health.</p>
+        </div>
+        <div class="w3-quarter">
+            <i class="fa fa-diamond w3-margin-bottom w3-jumbo about-icon"></i>
+            <p class="w3-large about-icon-title">Quality, Freshness</p>
+            <p>We use fresh, high-quality ingredients and prepare meals 
+                daily to ensure great taste and maximum nutritional value.</p>
+        </div>
+        <div class="w3-quarter">
+            <i class="fa fa-arrow-up w3-margin-bottom w3-jumbo about-icon"></i>
+            <p class="w3-large about-icon-title">Goal</p>
+            <p>The mission is to make healthy eating the natural minimum of daily life, so a balanced diet never feels difficult or out of reach.
+                 <strong>Flexible subscriptions with individually chosen meals </strong> support simple, sustainable wellness.</p>
+        </div>
+        <div class="w3-quarter">
+            <i class="fa fa-cog w3-margin-bottom w3-jumbo about-icon"></i>
+            <p class="w3-large about-icon-title">Support</p>
+            <p>We respect that every body and lifestyle is different. 
+                That is why we offer <strong>flexible plans</strong> and allow customers personally <strong>select meal programs</strong>
+                 to match their goals, tastes, and daily routines.</p>
+        </div>
+    </div>
+</div>
+
+<div class="w3-container promo-section">
+    <div class="w3-row-padding">
+        <div class="w3-col m6">
+            <h3 class="promo-title"> <strong> Power Your Life with Every Bite </strong></h3>
+            <p class="promo-text"> For the past three years, our company has been dedicated to making healthy nutrition simple,
+                accessible, and reliable. We began by partnering with a small number of firms, 
+                creating balanced meal programs designed specifically for corporate employees who wanted to stay energized, 
+                productive, and healthy throughout their workday.</p>
+            <p class="promo-text">Today, BalanceBite healthy food delivery service is available to everyone. 
+                We believe that balanced eating should not be a challenge but a natural part of everyday life, 
+                no matter how busy your schedule is. Each meal we prepare is thoughtfully designed and clearly l
+                abeled with full nutrition information, including calories, proteins, fats, and carbohydrates. </p>
+            <p class="promo-text"> Our mission is simple: to bring convenient, balanced, 
+                and great-tasting nutrition to your daily routine - so you can truly power your life with every bite.</p>
+            <p><a href="#feedback" class="promo-button"><i class="fa fa-th"></i> View Our Works</a></p>        </div>
+        <div class="w3-col m6 relative">
+            <img class="w3-image w3-round-large promo-image" src="food2.jpg" width="500" height="194">
+        </div>
+    </div>
+</div>
+
+<div class="w3-container meal-section" id="menu">
+    <h3 class="w3-center meal-title">MEAL PROGRAMS</h3>
+    <div class="w3-row-padding" style="margin-top:64px">
+        <div class="w3-col l3 m6 w3-margin-bottom meal-card">
+            <div class="w3-card">
+                <img src="lightbalance.webp" alt="Light" class="meal-image">
+                <div class="w3-container">
+                    <h3 class="meal-name">Light Balance</h3>
+                    <p class="w3-opacity meal-description">For: low activity lifestyle, office work, gentle wellness goals.</p>
+                    <p>Designed for people with minimal daily physical activity who want to maintain a healthy weight and steady energy levels. 
+                        Meals are balanced, moderately portioned, and easy to follow, helping build consistent healthy eating habits 
+                        without excess calories. <br> Focus: maintenance, wellbeing, daily balance. 
+                        <br> <span class="meal-calories"> Average calories: 2,000–2,700 kcal.</span></p>
+                    <p><button class="w3-button w3-light-grey w3-block order-button"><i class="fa fa-phone"></i> Order</button></p>
+                </div>
+            </div>
+        </div>
+        <div class="w3-col l3 m6 w3-margin-bottom meal-card">
+            <div class="w3-card">
+                <img src="fit1.webp" alt="Fit" class="meal-image">
+                <div class="w3-container">
+                    <h3 class="meal-name">Fit Control</h3>
+                    <p class="w3-opacity meal-description">For: weight management and gradual fat loss.</p>
+                    <p>Created for those who want to slim down in a safe and sustainable way, this plan 
+                        includes calorie-controlled meals rich in protein, fiber, and essential nutrients. 
+                        It supports fat reduction while keeping you full, energized, and nutritionally balanced. 
+                        <br> Focus: fat loss, portion control, healthy metabolism. 
+                        <br> <span class="meal-calories"> Average calories: 1,200–1,400 kcal.</span></p>
+                    <p><button class="w3-button w3-light-grey w3-block order-button"><i class="fa fa-phone"></i> Order</button></p>
+                </div>
+            </div>
+        </div>
+        <div class="w3-col l3 m6 w3-margin-bottom meal-card">
+            <div class="w3-card">
+                <img src="active.jpg" alt="Active" class="meal-image">
+                <div class="w3-container">
+                    <h3 class="meal-name">Active Energy</h3>
+                    <p class="w3-opacity meal-description">For: moderate physical activity, regular workouts, busy routines.</p>
+                    <p>Ideal for people who train several times per week or maintain an active lifestyle.
+                         Meals provide the right balance of complex carbohydrates, quality protein, and 
+                         healthy fats to support endurance, recovery, and stable energy throughout the day. 
+                         <br>Focus: performance, recovery, sustained energy. 
+                         <br> <span class="meal-calories"> Average calories: 3,200–3,500 kcal.</span></p>
+                    <p><button class="w3-button w3-light-grey w3-block order-button"><i class="fa fa-phone"></i> Order</button></p>
+                </div>
+            </div>
+        </div>
+        <div class="w3-col l3 m6 w3-margin-bottom meal-card">
+            <div class="w3-card">
+                <img src="power.webp" alt="Power" class="meal-image">
+                <div class="w3-container">
+                    <h3 class="meal-name">Power Performance</h3>
+                    <p class="w3-opacity meal-description">For: intense training, muscle support, high energy demand.</p>
+                    <p>Designed for athletes and highly active individuals, this program delivers increased
+                         calories and protein to aid muscle growth, strength, and recovery. 
+                         Ensure the body receives everything it needs to perform at its best. 
+                         <br> Focus: muscle support, peak performance. </p>
+                    <p class="meal-calories"> Average calories: 3,000–3,700 kcal.</p>
+                    <p><button class="w3-button w3-light-grey w3-block order-button"><i class="fa fa-phone"></i> Order</button></p>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="w3-container w3-row w3-center w3-padding-64 stats-section">
+    <div class="w3-quarter">
+        <span class="w3-xxlarge stat-number">3+</span> <br>Years of Experience 
+    </div>
+    <div class="w3-quarter">
+        <span class="w3-xxlarge stat-number">50,000+</span> <br>Meals Prepared 
+    </div>
+    <div class="w3-quarter">
+        <span class="w3-xxlarge stat-number">5,000+</span> <br>Happy Clients 
+    </div>
+    <div class="w3-quarter">
+        <span class="w3-xxlarge stat-number">100%</span> <br>Nutrition Transparency 
+    </div>
+</div>
+
+<div class="w3-container feedback-section" id="feedback">
+    <h3 class="w3-center feedback-title">Feedback From Our Clients</h3>
+    <p class="w3-center w3-large feedback-subtitle">What we've done for people</p>
+    <div class="w3-row-padding" style="margin-top:64px">
+        <div class="w3-col l3 m6">
+            <img src="fd1.jpg" style="width:100%" onclick="onClick(this)" class="w3-hover-opacity feedback-image" alt="Alex">
+        </div>
+        <div class="w3-col l3 m6">
+            <img src="fd2.jpg" style="width:100%" onclick="onClick(this)" class="w3-hover-opacity feedback-image" alt="Sarah">
+        </div>
+        <div class="w3-col l3 m6">
+            <img src="fd3.jpg" style="width:100%" onclick="onClick(this)" class="w3-hover-opacity feedback-image" alt="Emily">
+        </div>
+        <div class="w3-col l3 m6">
+            <img src="fd4.jpg" style="width:100%" onclick="onClick(this)" class="w3-hover-opacity feedback-image" alt="David">
+        </div>
+    </div>
+    
+    <div id="modal01" class="w3-modal w3-black modal-content" onclick="this.style.display='none'">
+        <span class="w3-button w3-xxlarge w3-black w3-padding-large w3-display-topright modal-close" title="Close Modal Image">×</span>
+        <div class="w3-modal-content w3-animate-zoom w3-center w3-transparent w3-padding-64 modal-img-container">
+            <img id="img01" class="w3-image">
+            <p id="caption" class="w3-opacity w3-large"></p>
+        </div>
+    </div>
+</div>
+
+<div class="w3-container w3-center w3-green pricing-section" id="subscriptions">
+    <h3 class="pricing-title">PRICING</h3>
+    <p class="w3-large pricing-subtitle">Choose a subscription plan that fits your needs.</p>
+    <div class="w3-row-padding" style="margin-top:64px">
+        <div class="w3-third w3-section">
+            <ul class="w3-ul w3-white w3-hover-shadow pricing-card">
+                <li class="w3-black w3-xlarge w3-padding-32 pricing-header">Weekly</li>
+                <li class="w3-padding-16 pricing-feature"><b>7 Days </b> of Healthy Meals</li>
+                <li class="w3-padding-16 pricing-feature"><b>Endless</b> Support</li>
+                <li class="w3-padding-16 pricing-feature"> <span class="w3-wide pricing-price">48,000 ₸</span> <br><span class="w3-opacity pricing-period">per week</span> </li>
+                <li class="w3-light-grey w3-padding-24 pricing-footer"> <button class="w3-button w3-black w3-padding-large pricing-button">Order Now</button> </li>
+            </ul>
+        </div>
+        <div class="w3-third">
+            <ul class="w3-ul w3-white w3-hover-shadow pricing-card">
+                <li class="w3-blue w3-xlarge w3-padding-48 pricing-header-blue">Monthly</li>
+                <li class="w3-padding-16 pricing-feature"><b>30 Days</b> of Healthy Meals</li>
+                <li class="w3-padding-16 pricing-feature"><b>Endless</b> Support</li>
+                <li class="w3-padding-16 pricing-feature"> <span class="w3-wide pricing-price">186,000 ₸</span> <br><span class="w3-opacity pricing-period">per month</span> </li>
+                <li class="w3-light-grey w3-padding-24 pricing-footer"> <button class="w3-button w3-black w3-padding-large pricing-button">Order Now</button> </li>
+            </ul>
+        </div>
+        <div class="w3-third w3-section">
+            <ul class="w3-ul w3-white w3-hover-shadow pricing-card">
+                <li class="w3-black w3-xlarge w3-padding-32 pricing-header">Bi-Weekly</li>
+                <li class="w3-padding-16 pricing-feature"><b>14 Days</b> of Healthy Meals</li>
+                <li class="w3-padding-16 pricing-feature"><b>Endless</b> Support</li>
+                <li class="w3-padding-16 pricing-feature"> <span class="w3-wide pricing-price">94,000 ₸</span> <br><span class="w3-opacity pricing-period">per 2 weeks</span> </li>
+                <li class="w3-light-grey w3-padding-24 pricing-footer"> <button class="w3-button w3-black w3-padding-large pricing-button">Order Now</button> </li>
+            </ul>
+        </div>
+    </div>
+</div>
+
+
+
+<div class="w3-container quiz-section" id="quiz">
+  <h3 class="quiz-title w3-center w3-padding w3-border w3-round">Find Your Food Personality & Get a Discount!</h3>
+
+    <p>1. What is your food personality?</p>
+    <select id="q1">
+        <option value="5">«Adventurer» - love trying new cuisines</option>
+        <option value="10">«Stabilizer» - stick with favorites</option>
+        <option value="15">«Energy Machine» - eat what fuels me best</option>
+    </select>
+
+    <p>2. What is your biggest kitchen struggle?</p>
+    <select id="q2">
+        <option value="10">No time / Hate cooking</option>
+        <option value="5">Buy groceries that spoil</option>
+        <option value="10">Tired of eating the same thing</option>
+    </select>
+
+    <p>3. What is food for you?</p>
+    <select id="q3">
+        <option value="5">Fuel, Energy source</option>
+        <option value="5">Medicine</option>
+        <option value="10">Stress relief/Joy</option>
+    </select>
+
+
+    <p>4. Your guilty pleasure?</p>
+    <select id="q4">
+        <option value="5"> Pasta with lots and lots of sauce </option>
+        <option value="5"> Chocolate - the more the better </option>
+        <option value="5"> Chips for every occasion </option>
+        <option value="10"> All of the above (and all at once) </option>
+    </select>
+
+    <p>5. Carbs are the biggest enemy?</p>
+    <select id="q5">
+        <option value="10">True - I avoid them at all cost</option>
+        <option value="5">False - Good carbs are a necessity</option>
+        <option value="5">I am confused</option>
+    </select>
+    
+    <br><br>
+    <button class="w3-button w3-green" id="submit-quiz" onclick="calculateDiscount()">Get My Discount</button>
+</div>
+
+<div id="resultBox" class="result-box" style="display:none;">
+  <p id="resultText"></p>
+</div>
+
+
+
+<div class="w3-container contact-section" id="ordernow">
+    <h3 class="w3-center contact-title">ORDER NOW</h3>
+    <p class="w3-center w3-large contact-subtitle">Health is Wealth. Make Your Decision:</p>
+    <div class="contact-info">
+        <p class="contact-detail"><i class="fa fa-map-marker fa-fw w3-xxlarge w3-margin-right contact-icon"></i> Astana, Kazakhstan</p>
+        <p class="contact-detail"><i class="fa fa-phone fa-fw w3-xxlarge w3-margin-right contact-icon"></i> Phone: +7 7054601717</p>
+        <p class="contact-detail"><i class="fa fa-envelope fa-fw w3-xxlarge w3-margin-right contact-icon"> </i> Email: balancebite@gmail.com</p>
+        <br>
+        <form action="/action_page.php" target="_blank" class="contact-form">
+            <p><input class="w3-input w3-border form-input" type="text" placeholder="Name" required name="Name"></p>
+            <p><input class="w3-input w3-border form-input" type="text" placeholder="Email" required name="Email"></p>
+            <p><input class="w3-input w3-border form-input" type="text" placeholder="Request" required name="Request"></p>
+            <p><input class="w3-input w3-border form-input" type="text" placeholder="Comments, Questions, Offers" required name="Comments, Questions, Offers"></p>
+            <p> <button class="w3-button w3-green submit-button" type="submit"> <i class="fa fa-paper-plane"></i> SEND MESSAGE </button> </p>
+        </form>
+    </div>
+</div>
+
+<footer class="w3-center w3-green w3-padding-64 footer">
+    <a href="#home" class="w3-button w3-light-grey back-to-top"><i class="fa fa-arrow-up w3-margin-right"></i>To the top</a>
+    <div class="w3-xlarge w3-section social-icons">
+        <i class="fa fa-facebook-official w3-hover-opacity social-icon"></i>
+        <i class="fa fa-instagram w3-hover-opacity social-icon"></i>
+        <i class="fa fa-snapchat w3-hover-opacity social-icon"></i>
+        <i class="fa fa-pinterest-p w3-hover-opacity social-icon"></i>
+        <i class="fa fa-twitter w3-hover-opacity social-icon"></i>
+        <i class="fa fa-linkedin w3-hover-opacity social-icon"></i>
+    </div>
+    <p>Choose <a href="https://www.w3schools.com/w3css/default.asp" title="W3.CSS" target="_blank" class="w3-hover-text-green footer-link">BalanceBite</a></p>
+</footer>
+
+</body>
+<script src="script.js"></script>
+</html>
